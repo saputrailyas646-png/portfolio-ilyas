@@ -411,67 +411,8 @@ input {
   background: var(--accent);
 } /* ROBOT ORBIT */
 
-.orbit::before {
-  content: "🤖";
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  font-size: 17px;
-  line-height: 1;
-  transform: translate(-50%, -50%);
-  z-index: 10;
-}
 
-.orbit-one::before {
-  animation: robotOrbitOne 12s linear infinite;
-}
 
-.orbit-two::before {
-  animation: robotOrbitTwo 18s linear infinite;
-}
-
-.orbit-three::before {
-  animation: robotOrbitThree 24s linear infinite;
-}
-
-@keyframes robotOrbitOne {
-  from {
-    transform: translate(-50%, -50%) rotate(0deg) translateX(130px) rotate(0deg);
-  }
-  to {
-    transform: translate(-50%, -50%) rotate(360deg) translateX(130px)
-      rotate(-360deg);
-  }
-}
-
-@keyframes robotOrbitTwo {
-  from {
-    transform: translate(-50%, -50%) rotate(0deg) translateX(180px) rotate(0deg);
-  }
-  to {
-    transform: translate(-50%, -50%) rotate(360deg) translateX(180px)
-      rotate(-360deg);
-  }
-}
-
-@keyframes robotOrbitThree {
-  from {
-    transform: translate(-50%, -50%) rotate(0deg) translateX(215px) rotate(0deg);
-  }
-  to {
-    transform: translate(-50%, -50%) rotate(360deg) translateX(215px)
-      rotate(-360deg);
-  }
-}
-
-@keyframes orbitRotate {
-  from {
-    rotate: 0deg;
-  }
-  to {
-    rotate: 360deg;
-  }
-}
 
 .visual-coordinate {
   position: absolute;
