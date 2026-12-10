@@ -103,8 +103,23 @@ input {
 .menu-toggle::-webkit-details-marker {
   display: none;
 }
+.lang-toggle {
+  height: 46px;
+  padding: 0 18px;
+  margin-left: auto;
+  margin-right: 14px;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: var(--text);
+  cursor: pointer;
+  transition: 0.3s ease;
+}
 
-.menu-toggle:hover {
+.lang-toggle:hover {
   background: var(--accent);
   border-color: var(--accent);
 }
