@@ -1,5 +1,5 @@
-import "../assets/styles/home.css";
 import "../assets/styles/global.css";
+import "../assets/styles/home.css";
 import joe from "../joe.jpg";
 
 const projects = [
@@ -43,6 +43,10 @@ const skills = [
   "UI Development",
 ];
 
+/* =========================================
+   NAVBAR
+========================================= */
+
 function Navbar() {
   return (
     <nav className="navbar">
@@ -60,12 +64,15 @@ function Navbar() {
           <a href="#about">
             About <span>01</span>
           </a>
+
           <a href="#projects">
             Projects <span>02</span>
           </a>
+
           <a href="#skills">
             Stack <span>03</span>
           </a>
+
           <a href="#contact">
             Let's talk <span>04</span>
           </a>
@@ -74,6 +81,10 @@ function Navbar() {
     </nav>
   );
 }
+
+/* =========================================
+   HERO
+========================================= */
 
 function Hero() {
   return (
@@ -91,12 +102,13 @@ function Hero() {
           </div>
 
           <h1>
-             Human First <br />
+            Human First
+            <br />
             <span>Building with intelligence.</span>
           </h1>
 
           <p className="hero-description">
-            Saya Ilyas — seseorang yang sedang berkembang di dunia front-end
+            Saya Ilyas saputra seseorang yang sedang berkembang di dunia front-end
             development, membangun pengalaman digital melalui kode, kreativitas,
             dan rasa ingin tahu.
           </p>
@@ -115,12 +127,15 @@ function Hero() {
         <div className="hero-visual">
           <div className="visual-grid"></div>
 
-          <div className="orbit orbit-one"></div>
-          <div className="orbit orbit-two"></div>
+          {/* Lingkaran orbit dan robot */}
+          <div className="orbit orbit-one" aria-hidden="true"></div>
+          <div className="orbit orbit-two" aria-hidden="true"></div>
+          <div className="orbit orbit-three" aria-hidden="true"></div>
 
+          {/* Foto profil */}
           <div className="visual-core">
-            <img src={joe} alt="" />
-            <div className="core-line"></div>
+            <img src={joe} alt="Foto profil Ilyas Saputra" />
+
             <span className="core-caption">DIGITAL / 01</span>
           </div>
 
@@ -139,6 +154,10 @@ function Hero() {
     </section>
   );
 }
+
+/* =========================================
+   ABOUT
+========================================= */
 
 function About() {
   return (
@@ -195,6 +214,10 @@ function About() {
   );
 }
 
+/* =========================================
+   PROJECTS
+========================================= */
+
 function Projects() {
   return (
     <section className="projects section" id="projects">
@@ -205,6 +228,7 @@ function Projects() {
 
       <div className="projects-heading">
         <h2>Selected projects.</h2>
+
         <p>
           Beberapa hal yang saya bangun,
           <br />
@@ -234,7 +258,11 @@ function Projects() {
             <a
               href={project.link}
               target={project.link.startsWith("http") ? "_blank" : undefined}
-              rel="noreferrer"
+              rel={
+                project.link.startsWith("http")
+                  ? "noopener noreferrer"
+                  : undefined
+              }
               className="project-link"
               aria-label={`View ${project.name}`}
             >
@@ -246,6 +274,10 @@ function Projects() {
     </section>
   );
 }
+
+/* =========================================
+   SKILLS
+========================================= */
 
 function Skills() {
   return (
@@ -287,6 +319,10 @@ function Skills() {
   );
 }
 
+/* =========================================
+   CONTACT
+========================================= */
+
 function Contact() {
   return (
     <section className="contact section" id="contact">
@@ -316,7 +352,7 @@ function Contact() {
           <a
             href="https://github.com/saputrailyas646-png"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
           >
             GitHub ↗
           </a>
@@ -328,11 +364,15 @@ function Contact() {
   );
 }
 
+/* =========================================
+   FOOTER
+========================================= */
+
 function Footer() {
   return (
     <footer className="footer">
       <a href="#home" className="brand">
-        ILYAS<span>.</span>
+        ILYAS<span>SAPUTRA</span>
       </a>
 
       <p>Designed & developed with curiosity.</p>
@@ -341,6 +381,10 @@ function Footer() {
     </footer>
   );
 }
+
+/* =========================================
+   MAIN APP
+========================================= */
 
 function App() {
   return (
