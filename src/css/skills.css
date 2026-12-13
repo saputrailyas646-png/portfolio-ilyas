@@ -1,0 +1,124 @@
+
+/* =========================================
+   SKILLS HEADING
+========================================= */
+
+.skills-heading h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(42px, 5.5vw, 72px);
+  line-height: 1.05;
+  letter-spacing: -3px;
+}
+
+.skills-heading h2 span {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+/* =========================================
+   SKILLS CONTENT
+========================================= */
+
+.skills-content {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 80px;
+  margin-top: 85px;
+}
+
+.skills-heading p {
+  max-width: 340px;
+  margin-top: 25px;
+  font-size: 14px;
+  line-height: 1.9;
+  color: var(--muted);
+}
+
+/* =========================================
+   SKILL GRID
+========================================= */
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border-top: 1px solid var(--line);
+}
+
+.skill-item {
+  min-height: 75px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 10px;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.skill-item:nth-child(odd) {
+  border-right: 1px solid var(--line);
+}
+
+.skill-item:hover {
+  background: rgba(197, 244, 103, 0.2);
+}
+
+.skill-index {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--muted);
+}
+
+.skill-arrow {
+  margin-left: auto;
+  color: var(--muted);
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+  .skills-content {
+    gap: 45px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+  .skills-heading h2 {
+    font-size: clamp(42px, 10vw, 60px);
+    letter-spacing: -2px;
+  }
+
+  .skills-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-top: 55px;
+  }
+
+  .skills-heading p {
+    font-size: 13px;
+  }
+
+  .skill-item {
+    min-height: 65px;
+    gap: 9px;
+    font-size: 11px;
+    padding: 12px 7px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .skill-item {
+    font-size: 10px;
+  }
+}

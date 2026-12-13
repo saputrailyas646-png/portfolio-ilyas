@@ -1,0 +1,104 @@
+/* =========================================
+   ABOUT
+========================================= */
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 70px;
+  margin-top: 90px;
+}
+
+.about-content h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(42px, 5.5vw, 72px);
+  line-height: 1.05;
+  letter-spacing: -3px;
+}
+
+.about-content h2 span {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.about-description {
+  max-width: 480px;
+}
+
+.about-description p {
+  font-size: 14px;
+  line-height: 1.95;
+  color: var(--muted);
+  margin-bottom: 22px;
+}
+
+.about-footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 100px;
+  padding-top: 25px;
+  border-top: 1px solid var(--line);
+}
+
+.small-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.about-footer p {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+  .about-content {
+    gap: 45px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    margin-top: 55px;
+  }
+
+  .about-content h2 {
+    font-size: clamp(42px, 10vw, 60px);
+    letter-spacing: -2px;
+  }
+
+  .about-description p {
+    font-size: 13px;
+  }
+
+  .about-footer {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-top: 60px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .about-footer {
+    grid-template-columns: 1fr;
+  }
+}

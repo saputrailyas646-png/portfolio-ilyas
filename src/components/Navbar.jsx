@@ -1,3 +1,5 @@
+import "../css/navbar.css";
+
 function Navbar({ t, language, setLanguage }) {
   return (
     <nav className="navbar">

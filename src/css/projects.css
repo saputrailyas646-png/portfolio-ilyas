@@ -1,0 +1,144 @@
+/* =========================================
+   PROJECTS
+========================================= */
+
+.projects-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 25px;
+  margin: 75px 0 45px;
+}
+
+.projects-heading h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(42px, 5vw, 65px);
+  letter-spacing: -3px;
+}
+
+.projects-heading p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.project-list {
+  border-top: 1px solid var(--line);
+}
+
+.project-card {
+  display: grid;
+  grid-template-columns: 65px 1fr 55px;
+  align-items: center;
+  gap: 25px;
+  padding: 40px 10px;
+  border-bottom: 1px solid var(--line);
+  transition: 0.3s ease;
+}
+
+.project-card:hover {
+  padding-left: 22px;
+  padding-right: 22px;
+  background: rgba(238, 238, 234, 0.65);
+}
+
+.project-number {
+  align-self: start;
+  padding-top: 5px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.project-category {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: var(--muted);
+}
+
+.project-info h3 {
+  margin-top: 12px;
+  font-family: var(--font-heading);
+  font-size: clamp(22px, 3vw, 34px);
+  letter-spacing: -1px;
+}
+
+.project-info p {
+  max-width: 600px;
+  margin-top: 10px;
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.project-tags span {
+  padding: 7px 11px;
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  font-size: 10px;
+  color: var(--muted);
+}
+
+.project-link {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  font-size: 19px;
+  transition: 0.3s ease;
+}
+
+.project-link:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  transform: rotate(45deg);
+}
+
+/* RESPONSIVE PROJECTS */
+
+@media (max-width: 700px) {
+  .projects-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    margin: 55px 0 30px;
+  }
+
+  .projects-heading h2 {
+    font-size: 43px;
+  }
+
+  .project-card {
+    grid-template-columns: 35px 1fr 35px;
+    gap: 12px;
+    padding: 30px 0;
+  }
+
+  .project-card:hover {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+
+  .project-info h3 {
+    font-size: 23px;
+  }
+
+  .project-info p {
+    font-size: 12px;
+  }
+
+  .project-link {
+    width: 34px;
+    height: 34px;
+  }
+}

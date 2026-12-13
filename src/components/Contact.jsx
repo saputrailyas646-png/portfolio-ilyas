@@ -1,3 +1,5 @@
+import "../css/contact.css"
+
 function Contact({ t }) {
   return (
     <section className="contact section" id="contact">

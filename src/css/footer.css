@@ -1,0 +1,55 @@
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+  min-height: 95px;
+  padding: 25px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  background: var(--dark);
+  border-top: 1px solid #363830;
+  color: var(--bg);
+}
+
+.footer .brand {
+  font-size: 16px;
+}
+
+.footer .brand span {
+  color: var(--accent);
+}
+
+.footer p,
+.footer > span {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.5px;
+  color: #999b91;
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+  .footer {
+    min-height: auto;
+    padding: 25px 6%;
+    flex-wrap: wrap;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .footer p {
+    order: 3;
+    width: 100%;
+  }
+}

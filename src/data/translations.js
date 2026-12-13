@@ -8,10 +8,10 @@ const translations = {
     },
     hero: {
       available: "TERBUKA UNTUK PELUANG",
-      title1: "Utamakan Manusia",
+      title1: "ILYAS SAPUTRA",
       title2: "Membangun dengan kecerdasan.",
       description:
-        "Saya Ilyas Saputra, seseorang yang sedang berkembang di dunia front-end development, membangun pengalaman digital melalui kode, kreativitas, dan rasa ingin tahu.",
+        "Saya Ilyas Saputra, seorang aspiring Full-Stack Web Developer yang terus berkembang dalam dunia teknologi. Saya tertarik membangun pengalaman digital yang menggabungkan kecerdasan manusia dengan kemajuan teknologi melalui kode, kreativitas, dan rasa ingin tahu. Bagi saya, teknologi bukan sekadar alat untuk menciptakan sesuatu, tetapi juga sarana untuk menghadirkan solusi yang bermakna.",
       explore: "Lihat karya saya",
       about: "Tentang saya ↓",
     },
@@ -72,10 +72,10 @@ const translations = {
     },
     hero: {
       available: "OPEN TO OPPORTUNITIES",
-      title1: "Human First",
+      title1: "ILYAS SAPUTRA",
       title2: "Building with intelligence.",
       description:
-        "I'm Ilyas Saputra, someone growing in the world of front-end development, building digital experiences through code, creativity, and curiosity.",
+        "I'm Ilyas Saputra, an aspiring Full-Stack Web Developer continuously growing in the world of technology. I'm passionate about building digital experiences that combine human intelligence with technological innovation through code, creativity, and curiosity. To me, technology is more than just a tool to create things; it's a way to deliver meaningful solutions.",
       explore: "Explore my work",
       about: "More about me ↓",
     },

@@ -1,13 +1,9 @@
 import joe from "../joe.jpg";
+import "../css/hero.css";
 
 function Hero({ t }) {
   return (
     <section className="hero" id="home">
-      <div className="hero-topline">
-        <span>PORTFOLIO / 2026</span>
-        <span>INDEPENDENT DEVELOPER</span>
-      </div>
-
       <div className="hero-content">
         <div className="hero-intro">
           <div className="availability">

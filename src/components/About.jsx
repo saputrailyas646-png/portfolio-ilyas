@@ -1,3 +1,4 @@
+import "../css/about.css";
 function About({ t }) {
   return (
     <section className="about section" id="about">

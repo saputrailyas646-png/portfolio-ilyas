@@ -1,3 +1,4 @@
+import "../css/projects.css"
 const projects = [
   {
     number: "01",

@@ -1,3 +1,6 @@
+import "../css/skills.css"
+
+
 const skills = [
   "HTML5",
   "CSS3",
