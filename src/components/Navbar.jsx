@@ -36,6 +36,9 @@ function Navbar({ t, language, setLanguage }) {
           <a href="#contact">
             {t.nav.contact} <span>04</span>
           </a>
+          <a href="curiculum vitae">curiculum vite 
+            <span>05</span>
+          </a>
         </div>
       </details>
     </nav>

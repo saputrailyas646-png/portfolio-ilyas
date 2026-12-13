@@ -6,7 +6,7 @@ function About({ t }) {
         <span>{t.about.label}</span>
         <span>{t.about.tagline}</span>
       </div>
-
+      
       <div className="about-content">
         <h2>
           {t.about.title1}
@@ -20,7 +20,8 @@ function About({ t }) {
           <p>{t.about.p3}</p>
         </div>
       </div>
-
+      
+      
       <div className="about-footer">
         <div>
           <span className="small-label">{t.about.focusLabel}</span>

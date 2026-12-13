@@ -1,4 +1,6 @@
 import "../assets/styles/global.css";
+import Loader from "../components/Loader";
+import CursorDot from "../components/CursorDot";
 
 import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
@@ -17,8 +19,12 @@ function App() {
   // bahasa awal website: Indonesia
   const [language, setLanguage] = useState("id");
   const t = translations[language];
+  const [loading, setLoading] = useState(true);
+ 
   return (
     <>
+      <CursorDot />
+      {loading && <Loader onFinish={() => setLoading(false)} />}
       <Navbar t={t} language={language} setLanguage={setLanguage} />{" "}
       <main>
         <Hero t={t} />

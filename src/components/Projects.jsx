@@ -1,25 +1,37 @@
-import "../css/projects.css"
+import "../css/projects.css";
+import ProjectCard from "./projectscard";
+import videocard from "../videobelajar_card.png";
+import porto from "../porto.jpeg"
+import comming from "../beriutnya.jpg"
+
 const projects = [
   {
     number: "01",
     name: "Video Belajar",
     category: "EDUCATION PLATFORM · REACT",
-    tags: ["React", "CSS", "JavaScript"],
-    link: "https://github.com/saputrailyas646-png/videobelajar",
+    tags: ["React", "Redux Toolkit", "Node.js", "MySQL"],
+    demo: "https://videobelajar.vercel.app",
+    github: "https://github.com/saputrailyas646-png/videobelajar",
+    color: "#dbe7f3",
+    image: videocard,
   },
   {
     number: "02",
     name: "Personal Portfolio",
     category: "PERSONAL PROJECT · WEB",
-    tags: ["React", "Vite", "Responsive"],
-    link: "#",
+    tags: ["java script", "React", "Responsive"],
+    demo: "https://portfolio-ilyas-five.vercel.app/",
+    github: "https://github.com/saputrailyas646-png/portfolio-ilyas",
+    color: "#f3e4d8",
+    image: porto,
   },
   {
     number: "03",
     name: "Future Project",
     category: "EXPLORATION · DEVELOPMENT",
     tags: ["UI Design", "Web", "Learning"],
-    link: "#",
+    color: "#e2edd9",
+    image: comming ,
   },
 ];
 
@@ -43,37 +55,16 @@ function Projects({ t }) {
 
       <div className="project-list">
         {projects.map((project, index) => (
-          <article className="project-card" key={project.number}>
-            <div className="project-number">{project.number}</div>
-
-            <div className="project-info">
-              <span className="project-category">{project.category}</span>
-
-              <h3>{project.name}</h3>
-
-              <p>{t.projects.descriptions[index]}</p>
-
-              <div className="project-tags">
-                {project.tags.map((tag) => (
-                  <span key={tag}>{tag}</span>
-                ))}
-              </div>
-            </div>
-
-            <a
-              href={project.link}
-              target={project.link.startsWith("http") ? "_blank" : undefined}
-              rel={
-                project.link.startsWith("http")
-                  ? "noopener noreferrer"
-                  : undefined
-              }
-              className="project-link"
-              aria-label={`View ${project.name}`}
-            >
-              ↗
-            </a>
-          </article>
+          <ProjectCard
+            key={project.number}
+            index={index}
+            description={t.projects.descriptions[index]}
+            subtitle={t.projects.subtitles[index]}
+            features={t.projects.features[index]}
+            featuresLabel={t.projects.featuresLabel}
+            demoLabel={t.projects.demoLabel}
+            {...project}
+          />
         ))}
       </div>
     </section>

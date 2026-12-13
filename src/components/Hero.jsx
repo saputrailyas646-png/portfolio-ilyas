@@ -1,3 +1,4 @@
+import TechStack from "./TechStack";
 import joe from "../joe.jpg";
 import "../css/hero.css";
 
@@ -52,6 +53,7 @@ function Hero({ t }) {
           <span className="visual-index">FIG. 001</span>
         </div>
       </div>
+      <TechStack />
 
       <div className="hero-bottom">
         <span>DESIGNING · DEVELOPING · LEARNING</span>
