@@ -4,12 +4,20 @@ import "../css/skills.css"
 const skills = [
   "HTML5",
   "CSS3",
+  "tailwind css",
   "JavaScript",
   "React",
-  "Vite",
+  "Node",
+  "Next.js",
+  "Postman",
+  "MySQL",
   "Git",
-  "Responsive Design",
-  "UI Development",
+  "GitHub",
+  "Express",
+  "Axios",
+  "Zustand",git
+
+  
 ];
 
 function Skills({ t }) {
