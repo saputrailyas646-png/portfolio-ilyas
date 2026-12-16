@@ -15,7 +15,7 @@ const skills = [
   "GitHub",
   "Express",
   "Axios",
-  "Zustand",git
+  "Zustand",
 
   
 ];
