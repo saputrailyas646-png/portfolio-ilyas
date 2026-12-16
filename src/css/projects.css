@@ -142,19 +142,11 @@
     height: 34px;
   }
 }
-.stack-card {
-  position: sticky;
-  top: calc(110px + var(--i) * 28px);
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 32px;
-  align-items: center;
-  min-height: 360px;
-  margin-bottom: 40px;
-  padding: 40px;
-  border-radius: 28px;
-  box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.08);
-}
+
+/* =========================================
+   STACK CARD (PROJECT CARD YANG MENUMPUK)
+========================================= */
+
 .stack-card {
   position: sticky;
   top: calc(110px + var(--i) * 28px);
@@ -285,6 +277,7 @@
 
 .stack-buttons {
   display: flex;
+  flex-wrap: wrap;
   gap: 10px;
   margin-top: auto;
 }
@@ -309,22 +302,74 @@
   color: #fff;
 }
 
+/* =========================================
+   TABLET & MOBILE
+========================================= */
+
 @media (max-width: 900px) {
   .stack-card {
     grid-template-columns: 1fr;
-    top: calc(90px + var(--i) * 20px);
+    min-height: 0;
+    position: relative;
+    top: auto;
+    margin-bottom: 24px;
+    border-radius: 22px;
   }
 
   .stack-media {
-    height: 240px;
+    height: 220px;
     min-height: 0;
   }
 
   .stack-info {
-    padding: 24px;
+    padding: 22px 20px 24px;
+  }
+
+  .stack-badge {
+    margin-bottom: 14px;
+    padding: 6px 12px;
+    font-size: 11px;
+  }
+
+  .stack-info h3 {
+    font-size: 30px;
+  }
+
+  .stack-desc {
+    margin-bottom: 18px;
+    font-size: 14px;
+    line-height: 1.6;
   }
 
   .stack-features {
     grid-template-columns: 1fr;
+  }
+
+  .stack-tags span {
+    padding: 5px 12px;
+    font-size: 12px;
+  }
+
+  .stack-buttons {
+    width: 100%;
+  }
+
+  .stack-btn {
+    flex: 1;
+    text-align: center;
+  }
+}
+
+@media (max-width: 420px) {
+  .stack-media {
+    height: 190px;
+  }
+
+  .stack-info {
+    padding: 20px 16px 22px;
+  }
+
+  .stack-info h3 {
+    font-size: 26px;
   }
 }

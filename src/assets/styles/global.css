@@ -140,8 +140,7 @@ input {
 
 .loader-exit {
   transform: translateY(-100%);
-}
-.cursor-dot {
+}.cursor-dot {
   position: fixed;
   top: 0;
   left: 0;
@@ -180,11 +179,13 @@ input {
   opacity: 1;
 }
 
-@media (hover: none) {
+/* Sembunyikan kursor custom di HP dan tablet (perangkat sentuh) */
+@media (hover: none), (pointer: coarse) {
   .cursor-dot {
     display: none;
   }
-}.hero .hero-visual {
+}
+.hero .hero-visual {
   position: relative;
   overflow: visible;
 }
