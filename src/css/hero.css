@@ -10,16 +10,25 @@
   justify-content: space-between;
 }
 
-.hero-topline,
 .hero-bottom {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
   font-family: var(--font-mono);
   font-size: 10px;
   letter-spacing: 1px;
   color: var(--muted);
+}
+
+.hero-bottom a {
+  transition: 0.3s ease;
+}
+
+.hero-bottom a:hover {
+  color: var(--text);
 }
 
 .hero-content {
@@ -38,11 +47,11 @@
   display: inline-flex;
   align-items: center;
   gap: 9px;
+  margin-bottom: 28px;
   font-family: var(--font-mono);
   font-size: 10px;
   letter-spacing: 1px;
   color: var(--muted);
-  margin-bottom: 28px;
 }
 
 .status-dot {
@@ -161,6 +170,12 @@
   border: 7px solid rgba(246, 246, 242, 0.9);
   background: var(--surface);
   box-shadow: 0 15px 45px rgba(23, 24, 21, 0.12);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.visual-core:hover {
+  transform: translate(-50%, -50%) scale(1.05);
 }
 
 .visual-core img {
@@ -208,8 +223,8 @@
 .orbit-three {
   width: 430px;
   height: 430px;
-  border-color: rgba(23, 24, 21, 0.12);
   border-style: dotted;
+  border-color: rgba(23, 24, 21, 0.12);
 }
 
 .orbit-one::before,
@@ -241,13 +256,23 @@
   background: var(--accent);
 }
 
-.visual-coordinate {
+.visual-coordinate,
+.visual-index {
   position: absolute;
   z-index: 6;
   font-family: var(--font-mono);
-  font-size: 10px;
   color: var(--muted);
   letter-spacing: 1px;
+}
+
+.visual-coordinate {
+  font-size: 10px;
+}
+
+.visual-index {
+  bottom: 22px;
+  left: 22px;
+  font-size: 9px;
 }
 
 .coordinate-top {
@@ -260,28 +285,52 @@
   right: 22px;
 }
 
-.visual-index {
-  position: absolute;
-  bottom: 22px;
-  left: 22px;
-  font-family: var(--font-mono);
-  font-size: 9px;
-  color: var(--muted);
-  letter-spacing: 1px;
-  z-index: 6;
+/* =========================================
+   FOTO ZOOM (KLIK FOTO HERO)
+========================================= */
+
+.photo-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  cursor: zoom-out;
+  animation: overlayFade 0.4s ease;
 }
 
-.hero-bottom {
-  padding-top: 20px;
-  border-top: 1px solid var(--line);
+.photo-zoomed {
+  width: min(80vw, 480px);
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 8px solid rgba(246, 246, 242, 0.95);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+  animation: photoPop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
-.hero-bottom a {
-  transition: 0.3s ease;
+@keyframes overlayFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
-.hero-bottom a:hover {
-  color: var(--text);
+@keyframes photoPop {
+  from {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
 
 /* =========================================
@@ -335,7 +384,6 @@
     padding: 25px 6% 20px;
   }
 
-  .hero-topline,
   .hero-bottom {
     font-size: 8px;
     letter-spacing: 0.5px;
@@ -362,7 +410,6 @@
   }
 
   .hero-visual {
-    width: 100%;
     max-width: 400px;
     height: 330px;
   }
@@ -394,7 +441,6 @@
 ========================================= */
 
 @media (max-width: 380px) {
-  .hero-topline,
   .hero-bottom {
     font-size: 7px;
   }

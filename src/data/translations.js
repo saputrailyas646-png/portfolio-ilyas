@@ -67,6 +67,7 @@ const translations = {
       ],
       featuresLabel: "FITUR UTAMA",
       demoLabel: "Demo langsung",
+      docsLabel: "Dokumentasi",
     },
     skills: {
       label: "03 / PERALATAN",
@@ -157,6 +158,7 @@ const translations = {
       ],
       featuresLabel: "KEY FEATURES",
       demoLabel: "Live demo",
+      docsLabel: "Documentation",
     },
     skills: {
       label: "03 / TOOLKIT",

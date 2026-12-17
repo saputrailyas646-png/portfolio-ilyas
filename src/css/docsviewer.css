@@ -1,0 +1,103 @@
+button.stack-btn {
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.docs-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100000;
+  background: rgba(10, 14, 12, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.docs-modal {
+  width: min(1100px, 100%);
+  background: #15201b;
+  color: #eef3ea;
+  border-radius: 20px;
+  padding: 16px 16px 20px;
+}
+.docs-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 12px;
+}
+.docs-title {
+  font-size: 15px;
+  font-weight: 600;
+}
+.docs-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.docs-link {
+  color: #eef3ea;
+  font-size: 14px;
+  border: 1px solid #3a4a41;
+  border-radius: 8px;
+  padding: 6px 12px;
+  text-decoration: none;
+}
+.docs-link:hover {
+  background: #eef3ea;
+  color: #15201b;
+}
+.docs-close,
+.docs-nav {
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid #3a4a41;
+  background: transparent;
+  color: #eef3ea;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  flex: none;
+}
+.docs-close:hover,
+.docs-nav:hover:not(:disabled) {
+  background: #eef3ea;
+  color: #15201b;
+}
+.docs-nav:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+.docs-stage {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.docs-img {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  border-radius: 12px;
+  background: #f7f8f4;
+}
+@media (max-width: 640px) {
+  .docs-modal {
+    padding: 12px 10px 16px;
+  }
+  .docs-stage {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+  .docs-img {
+    order: -1; /* gambar di atas, memenuhi lebar jendela */
+    flex: 0 0 100%;
+  }
+  .docs-link {
+    display: none; /* tombol unduh disembunyikan di layar kecil */
+  }
+}

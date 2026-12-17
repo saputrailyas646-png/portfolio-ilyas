@@ -12,6 +12,11 @@ const projects = [
     tags: ["React", "Redux Toolkit", "Node.js", "MySQL"],
     demo: "https://videobelajar.vercel.app",
     github: "https://github.com/saputrailyas646-png/videobelajar",
+    docs: {
+      folder: "/docs/videobelajar",
+      pages: 15,
+      pdf: "/docs/videobelajar/Dokumentasi_VideoBelajar.pdf",
+    },
     color: "#dbe7f3",
     image: videocard,
   },
@@ -31,7 +36,7 @@ const projects = [
     category: "EXPLORATION · DEVELOPMENT",
     tags: ["UI Design", "Web", "Learning"],
     color: "#e2edd9",
-    image: comming ,
+    image: comming,
   },
 ];
 
@@ -63,6 +68,7 @@ function Projects({ t }) {
             features={t.projects.features[index]}
             featuresLabel={t.projects.featuresLabel}
             demoLabel={t.projects.demoLabel}
+            docsLabel={t.projects.docsLabel}
             {...project}
           />
         ))}

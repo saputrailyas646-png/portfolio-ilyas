@@ -1,3 +1,5 @@
+import DocsButton from "./DocsButton";
+
 function ProjectCard({
   index,
   number,
@@ -8,11 +10,13 @@ function ProjectCard({
   image,
   demo,
   github,
+  docs,
   subtitle,
   description,
   features = [],
   featuresLabel,
   demoLabel,
+  docsLabel,
 }) {
   return (
     <article className="stack-card" style={{ "--i": index, background: color }}>
@@ -57,6 +61,7 @@ function ProjectCard({
               {demoLabel} ↗
             </a>
           )}
+          {docs && <DocsButton docs={docs} label={docsLabel} />}
           {github && (
             <a
               href={github}

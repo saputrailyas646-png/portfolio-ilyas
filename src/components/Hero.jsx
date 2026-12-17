@@ -1,8 +1,11 @@
+import { useState } from "react";
 import TechStack from "./TechStack";
 import joe from "../joe.jpg";
 import "../css/hero.css";
 
 function Hero({ t }) {
+const [zoomed, setZoomed] = useState(false);
+
   return (
     <section className="hero" id="home">
       <div className="hero-content">
@@ -40,9 +43,9 @@ function Hero({ t }) {
           <div className="orbit orbit-three" aria-hidden="true"></div>
 
           {/* Foto profil */}
-          <div className="visual-core">
+          <div className="visual-core" onClick={() => setZoomed(true)}>
+            {" "}
             <img src={joe} alt="Foto profil Ilyas Saputra" />
-
             <span className="core-caption">DIGITAL / 01</span>
           </div>
 
@@ -59,6 +62,15 @@ function Hero({ t }) {
         <span>DESIGNING · DEVELOPING · LEARNING</span>
         <a href="#about">SCROLL TO DISCOVER ↓</a>
       </div>
+      {zoomed && (
+        <div className="photo-overlay" onClick={() => setZoomed(false)}>
+          <img
+            className="photo-zoomed"
+            src={joe}
+            alt="Foto profil Ilyas Saputra"
+          />
+        </div>
+      )}
     </section>
   );
 }
