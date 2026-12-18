@@ -1,7 +1,17 @@
 import { useState } from "react";
 import TechStack from "./TechStack";
+import DocsButton from "./DocsButton";
+
 import joe from "../joe.jpg";
 import "../css/hero.css";
+
+
+const motivationDocs = {
+  folder: "/motivation",
+  pages: 6,
+  pdf: "/motivation/motivation-letter.pdf",
+  portrait: true,
+};
 
 function Hero({ t }) {
 const [zoomed, setZoomed] = useState(false);
@@ -31,6 +41,17 @@ const [zoomed, setZoomed] = useState(false);
             <a href="#about" className="button-text">
               {t.hero.about}
             </a>
+
+            <DocsButton
+              docs={motivationDocs}
+              label={
+                <>
+                  Motivation Letter <span>↗</span>
+                </>
+              }
+              className="button-outline"
+              title="Motivation Letter"
+            />
           </div>
         </div>
 

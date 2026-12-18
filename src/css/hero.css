@@ -1,3 +1,4 @@
+
 /* =========================================
    HERO SECTION
 ========================================= */
@@ -83,29 +84,52 @@
   line-height: 1.9;
 }
 
+/* =========================================
+   HERO BUTTONS
+========================================= */
+
 .hero-actions {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 28px;
+  gap: 14px;
   margin-top: 35px;
 }
 
-.button-primary {
+/* Ukuran dasar semua tombol */
+
+.hero-actions .button-primary,
+.hero-actions .button-text,
+.hero-actions .button-outline {
+  box-sizing: border-box;
+  min-height: 50px;
+  padding: 0 18px;
   display: inline-flex;
   align-items: center;
-  gap: 25px;
-  padding: 16px 20px;
+  justify-content: center;
+  gap: 14px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  border: 1px solid var(--dark);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Tombol utama */
+
+.hero-actions .button-primary {
   background: var(--dark);
   color: white;
-  font-size: 13px;
-  border: 1px solid var(--dark);
-  transition: 0.3s ease;
 }
 
 .button-primary span {
-  color: var(--accent);
+  color: #e34b4b;
   font-size: 17px;
+  transition: transform 0.3s ease;
 }
 
 .button-primary:hover {
@@ -117,16 +141,46 @@
 
 .button-primary:hover span {
   color: var(--dark);
+  transform: translate(3px, -3px);
 }
 
-.button-text {
-  font-size: 13px;
-  color: var(--muted);
-  transition: 0.3s ease;
-}
+/* Tombol Tentang Saya */
 
-.button-text:hover {
+.hero-actions .button-text {
+  background: transparent;
   color: var(--text);
+}
+
+.hero-actions .button-text:hover {
+  background: var(--dark);
+  border-color: var(--dark);
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* Tombol Motivation Letter */
+
+.hero-actions .button-outline {
+  background: transparent;
+  color: var(--text);
+}
+
+.hero-actions .button-outline span {
+  color: #e34b4b;
+  font-size: 15px;
+  transition: transform 0.3s ease;
+}
+
+.hero-actions .button-outline:hover {
+  background: var(--dark);
+  border-color: var(--dark);
+  color: white;
+  transform: translateY(-3px);
+}
+
+.hero-actions .button-outline:hover span {
+  color: white;
+  transform: translate(3px, -3px);
 }
 
 /* =========================================
@@ -197,6 +251,8 @@
   white-space: nowrap;
   text-shadow: 0 1px 5px rgba(0, 0, 0, 0.6);
 }
+
+/* Orbit */
 
 .orbit {
   position: absolute;
@@ -286,7 +342,7 @@
 }
 
 /* =========================================
-   FOTO ZOOM (KLIK FOTO HERO)
+   FOTO ZOOM
 ========================================= */
 
 .photo-overlay {
@@ -314,12 +370,8 @@
 }
 
 @keyframes overlayFade {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 @keyframes photoPop {
@@ -407,6 +459,18 @@
   .hero-description {
     font-size: 13px;
     margin-top: 22px;
+  }
+
+  .hero-actions {
+    gap: 10px;
+  }
+
+  .hero-actions .button-primary,
+  .hero-actions .button-text,
+  .hero-actions .button-outline {
+    min-height: 46px;
+    padding: 0 13px;
+    font-size: 11px;
   }
 
   .hero-visual {

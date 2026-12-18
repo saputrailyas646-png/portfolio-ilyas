@@ -2,7 +2,12 @@ import { useState, useEffect, useCallback } from "react";
 import { createPortal } from "react-dom";
 import "../css/docsviewer.css";
 
-function DocsButton({ docs, label = "Dokumentasi" }) {
+function DocsButton({
+  docs,
+  label = "Dokumentasi",
+  className = "stack-btn",
+  title = "Dokumentasi",
+}) {
   const [open, setOpen] = useState(false);
   const [index, setIndex] = useState(0);
   const [touchX, setTouchX] = useState(null);
@@ -57,17 +62,21 @@ function DocsButton({ docs, label = "Dokumentasi" }) {
 
   return (
     <>
-      <button type="button" className="stack-btn" onClick={openViewer}>
+      <button type="button" className={className} onClick={openViewer}>
         {label}
       </button>
 
       {open &&
         createPortal(
           <div className="docs-overlay" onClick={close}>
-            <div className="docs-modal" onClick={(e) => e.stopPropagation()}>
+            <div
+              className={`docs-modal ${docs.portrait ? "docs-portrait" : ""}`}
+              onClick={(e) => e.stopPropagation()}
+            >
+              {" "}
               <div className="docs-top">
                 <span className="docs-title">
-                  Dokumentasi · {index + 1} / {docs.pages}
+                  {title} · {index + 1} / {docs.pages}
                 </span>
                 <div className="docs-actions">
                   {docs.pdf && (
@@ -80,7 +89,6 @@ function DocsButton({ docs, label = "Dokumentasi" }) {
                   </button>
                 </div>
               </div>
-
               <div
                 className="docs-stage"
                 onTouchStart={(e) => setTouchX(e.touches[0].clientX)}
